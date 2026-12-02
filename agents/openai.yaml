@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill_Ads_Creators"
+  short_description: "Group videos into 3:2:2 ads with Rings and feedback"
+  default_prompt: "Use $skill-ads-creators to analyze my creative folder, verify Macsara products and prices, and manage English 3:2:2 Flexible Ads groups by Ring with saved feedback."

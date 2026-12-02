@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.ads-creators/
+Flexible Ads/
+Đã lên Ads/
+Đã Upload/
+*.mp4
+*.mov
+*.MOV
+*.m4v
+*.webm
+*.mkv
+*.avi
+*.sqlite*
+.env*
+project.json
+*Project-Snapshot*.json
+analysis.json
+*-Reports.zip
+work/
+outputs/
