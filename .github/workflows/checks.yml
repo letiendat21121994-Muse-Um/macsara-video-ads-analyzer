@@ -1,0 +1,17 @@
+name: Local Studio checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check persistent groups, copy history and exports
+        run: python -X utf8 scripts/test_flexible_app.py
+      - name: Check AI handoff, Auto Group and processed lists
+        run: python -X utf8 scripts/test_analysis_workflow.py
